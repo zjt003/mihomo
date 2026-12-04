@@ -10,6 +10,7 @@ proxy-providers:
     url: ""
     # 覆盖节点内容(additional-suffix在节点名称后增加固定后缀 additional-prefix在节点名称前增加固定前缀)
     override: {additional-suffix: '[run]'}
+log-level: warning
 ipv6: true
 allow-lan: false
 mixed-port: 7890
@@ -28,6 +29,7 @@ dns:
   fake-ip-filter:
     - "+.lan"
     - "+.local"
+    - "+.push.apple.com"
     - "time.*.com"
     - "ntp.*.com"
     - "connect.rom.miui.com"
@@ -58,8 +60,8 @@ dns:
     - https://dns.alidns.com/dns-query
     - https://doh.pub/dns-query
   proxy-server-nameserver:
-    - https://cloudflare-dns.com/dns-query
-    - https://dns.google/dns-query
+    - https://dns.alidns.com/dns-query
+    - https://doh.pub/dns-query
   fallback:
     - https://cloudflare-dns.com/dns-query
     - https://dns.google/dns-query
