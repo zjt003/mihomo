@@ -21,7 +21,6 @@ profile:
 dns:
   enable: true
   ipv6: true
-  prefer-h3: true
   use-hosts: true
   use-system-hosts: false
   enhanced-mode: fake-ip
@@ -51,8 +50,8 @@ dns:
     - "+.henzanapp.com"
     - "+.pconline.com.cn"
   default-nameserver:
-    - tls://223.5.5.5
-    - tls://119.29.29.29
+    - 223.5.5.5
+    - 119.29.29.29
   nameserver:
     - https://dns.alidns.com/dns-query
     - https://doh.pub/dns-query
@@ -164,9 +163,12 @@ rules:
 - GEOSITE,category-ads-all,REJECT
 - RULE-SET,anti-AD,REJECT
 - RULE-SET,秋风广告规则,REJECT
-- RULE-SET,private_ip,直连,no-resolve
 #域名
 - RULE-SET,private_domain,直连,no-resolve
+- RULE-SET,apple_domain,Apple
+- RULE-SET,applemusic_domain,Apple
+- RULE-SET,bilibili_domain,哔哩哔哩
+- RULE-SET,cn_domain,国内
 - RULE-SET,biliintl_domain,哔哩东南亚
 - RULE-SET,ehentai_domain,ehentai
 - RULE-SET,github_domain,其他
@@ -175,18 +177,17 @@ rules:
 - RULE-SET,google_domain,Google
 - RULE-SET,telegram_domain,Telegram
 - RULE-SET,netflix_domain,NETFLIX
-- RULE-SET,bilibili_domain,哔哩哔哩
 - RULE-SET,bahamut_domain,巴哈姆特
 - RULE-SET,spotify_domain,Spotify
 - RULE-SET,pixiv_domain,其他
 - RULE-SET,geolocation-!cn,其他
 #IP
+- RULE-SET,private_ip,直连,no-resolve
+- RULE-SET,cn_ip,国内
 - RULE-SET,google_ip,Google
 - RULE-SET,netflix_ip,NETFLIX
 - RULE-SET,telegram_ip,Telegram
 - RULE-SET,twitter_ip,Twitter
-- RULE-SET,cn_domain,国内
-- RULE-SET,cn_ip,国内
 - MATCH,其他
 
 rule-anchor:
@@ -199,6 +200,15 @@ rule-providers:
   cn_domain:
     <<: *domain
     url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.yaml"
+  apple_domain:
+    <<: *domain
+    url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple-cn.yaml"
+  applemusic_domain:
+    <<: *domain
+    url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple-music@cn.yaml"
+  bilibili_domain:
+    <<: *domain
+    url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/bilibili.yaml"
   biliintl_domain:
     <<: *domain
     url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/biliintl.yaml"
@@ -223,9 +233,6 @@ rule-providers:
   netflix_domain:
     <<: *domain
     url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/netflix.yaml"
-  bilibili_domain:
-    <<: *domain
-    url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/bilibili.yaml"
   bahamut_domain:
     <<: *domain
     url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/bahamut.yaml"
@@ -263,6 +270,9 @@ rule-providers:
   twitter_ip:
     <<: *ip
     url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/twitter.yaml"
+  telegram_ip:
+    <<: *ip
+    url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/telegram.yaml"
   telegram_ip:
     <<: *ip
     url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/telegram.yaml"
