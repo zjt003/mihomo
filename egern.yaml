@@ -518,68 +518,64 @@ rules:
       match: 172.16.0.0/12
       policy: DIRECT
   - rule_set:
-      match: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/private.list
+      match: https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Egern/Lan/Lan.yaml
       policy: DIRECT
       update_interval: 86400
   - rule_set:
-      match: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple@cn.list
+      match: https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Egern/Apple/Apple.yaml
       policy: Apple
       update_interval: 86400
   - rule_set:
-      match: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple-music@cn.list
+      match: https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Egern/AppleMusic/AppleMusic.yaml
       policy: Apple
       update_interval: 86400
   - rule_set:
-      match: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/bilibili.list
+      match: https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Egern/BiliBili/BiliBili.yaml
       policy: 哔哩哔哩
       update_interval: 86400
   - rule_set:
-      match: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.list
+      match: https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Egern/China/China.yaml
       policy: 国内
       update_interval: 86400
   - rule_set:
-      match: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/biliintl.list
+      match: https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Egern/BiliBiliIntl/BiliBiliIntl.yaml
       policy: 哔哩东南亚
       update_interval: 86400
   - rule_set:
-      match: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/ehentai.list
+      match: https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Egern/Ehentai/Ehentai.yaml
       policy: ehentai
       update_interval: 86400
   - rule_set:
-      match: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github.list
+      match: https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Egern/GitHub/GitHub.yaml
       policy: Github
       update_interval: 86400
   - rule_set:
-      match: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/twitter.list
+      match: https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Egern/Twitter/Twitter.yaml
       policy: Twitter
       update_interval: 86400
   - rule_set:
-      match: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/youtube.list
+      match: https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Egern/YouTube/YouTube.yaml
       policy: YouTube
       update_interval: 86400
   - rule_set:
-      match: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google.list
+      match: https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Egern/Google/Google.yaml
       policy: Google
       update_interval: 86400
   - rule_set:
-      match: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/telegram.list
+      match: https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Egern/Telegram/Telegram.yaml
       policy: Telegram
       update_interval: 86400
   - rule_set:
-      match: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/netflix.list
+      match: https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Egern/Netflix/Netflix.yaml
       policy: NETFLIX
       update_interval: 86400
   - rule_set:
-      match: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/bahamut.list
+      match: https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Egern/Bahamut/Bahamut.yaml
       policy: 巴哈姆特
       update_interval: 86400
   - rule_set:
-      match: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/spotify.list
+      match: https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Egern/Spotify/Spotify.yaml
       policy: Spotify
-      update_interval: 86400
-  - rule_set:
-      match: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/pixiv.list
-      policy: 其他
       update_interval: 86400
   - rule_set:
       match: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.list
@@ -588,25 +584,5 @@ rules:
   - geoip:
       match: CN
       policy: 国内
-  - rule_set:
-      match: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cn.list
-      policy: 国内
-      update_interval: 86400
-  - rule_set:
-      match: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/google.list
-      policy: Google
-      update_interval: 86400
-  - rule_set:
-      match: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/netflix.list
-      policy: NETFLIX
-      update_interval: 86400
-  - rule_set:
-      match: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/telegram.list
-      policy: Telegram
-      update_interval: 86400
-  - rule_set:
-      match: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/twitter.list
-      policy: Twitter
-      update_interval: 86400
   - default:
-      policy: 其他
+      policy: 默认
