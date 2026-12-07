@@ -4,28 +4,28 @@ hijack_dns:
   - "*:53"
 dns:
   bootstrap:
-  - 223.5.5.5
-  - 119.29.29.29
+    - 223.5.5.5
+    - 119.29.29.29
   upstreams:
     domestic:
+      - https://dns.alidns.com/dns-query
+      - https://doh.pub/dns-query
+    proxy:
+      - https://cloudflare-dns.com/dns-query
+      - https://dns.google/dns-query
+  forward:
+    - domain_suffix:
+        match: cn
+        value: domestic
+    - domain_wildcard:
+        match: "*.cn"
+        value: domestic
+    - domain_wildcard:
+        match: "*"
+        value: proxy
+  proxy_nameservers:
     - https://dns.alidns.com/dns-query
     - https://doh.pub/dns-query
-    proxy:
-    - https://cloudflare-dns.com/dns-query
-    - https://dns.google/dns-query
-  forward:
-  - domain_suffix:
-      match: cn
-      value: domestic
-  - domain_wildcard:
-      match: "*.cn"
-      value: domestic
-  - domain_wildcard:
-      match: "*"
-      value: proxy
-  proxy_nameservers:
-  - https://dns.alidns.com/dns-query
-  - https://doh.pub/dns-query
 policy_groups:
   - external:
       name: ikuuu
