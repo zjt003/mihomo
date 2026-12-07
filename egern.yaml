@@ -1,7 +1,7 @@
 ipv6: true
 allow_external_connections: true
 hijack_dns:
-  - '*:53'
+  - "*:53"
 dns:
   bootstrap:
   - 223.5.5.5
@@ -18,10 +18,10 @@ dns:
       match: cn
       value: domestic
   - domain_wildcard:
-      match: '*.cn'
+      match: "*.cn"
       value: domestic
   - domain_wildcard:
-      match: '*'
+      match: "*"
       value: proxy
   proxy_nameservers:
   - https://dns.alidns.com/dns-query
