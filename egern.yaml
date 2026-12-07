@@ -1,0 +1,612 @@
+ipv6: true
+allow_external_connections: true
+hijack_dns:
+- '*:53'
+dns:
+  bootstrap:
+  - 223.5.5.5
+  - 119.29.29.29
+  upstreams:
+    domestic:
+    - https://dns.alidns.com/dns-query
+    - https://doh.pub/dns-query
+    proxy:
+    - https://cloudflare-dns.com/dns-query
+    - https://dns.google/dns-query
+  forward:
+  - domain_suffix:
+      match: cn
+      value: domestic
+  - domain_wildcard:
+      match: '*.cn'
+      value: domestic
+  - domain_wildcard:
+      match: '*'
+      value: proxy
+  proxy_nameservers:
+  - https://dns.alidns.com/dns-query
+  - https://doh.pub/dns-query
+policy_groups:
+- external:
+    name: ikuuu
+    type: select
+    urls:
+    - https://ng10l.no-mad-sub.one/link/aaaaaaa?clash=3&extend=1
+    update_interval: 3600
+- external:
+    name: 网际快车
+    type: select
+    urls:
+    - https://wj-kc.com/api/subscript/flclash/aaaaaaaaaa/aaaa-b8a3-4121-a3e7-aaaaa
+    update_interval: 3600
+- external:
+    name: 魔法
+    type: select
+    urls:
+    - https://get.apple-render.top/subscribe?token=aaaaaa
+    update_interval: 3600
+- select:
+    name: 默认
+    policies:
+    - 自动选择
+    - DIRECT
+    - 香港
+    - 香港自动选择
+    - 台湾
+    - 台湾自动选择
+    - 日本
+    - 日本自动选择
+    - 新加坡
+    - 新加坡自动选择
+    - 美国
+    - 美国自动选择
+    - 英国
+    - 英国自动选择
+    - 其它地区
+    - 全部节点
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Proxy.png
+- select:
+    name: Google
+    policies:
+    - 默认
+    - DIRECT
+    - 香港
+    - 香港自动选择
+    - 台湾
+    - 台湾自动选择
+    - 日本
+    - 日本自动选择
+    - 新加坡
+    - 新加坡自动选择
+    - 美国
+    - 美国自动选择
+    - 英国
+    - 英国自动选择
+    - 其它地区
+    - 全部节点
+    - 自动选择
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Google_Search.png
+- select:
+    name: Apple
+    policies:
+    - 默认
+    - DIRECT
+    - 香港
+    - 香港自动选择
+    - 台湾
+    - 台湾自动选择
+    - 日本
+    - 日本自动选择
+    - 新加坡
+    - 新加坡自动选择
+    - 美国
+    - 美国自动选择
+    - 英国
+    - 英国自动选择
+    - 其它地区
+    - 全部节点
+    - 自动选择
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Apple.png
+- select:
+    name: Github
+    policies:
+    - 默认
+    - DIRECT
+    - 香港
+    - 香港自动选择
+    - 台湾
+    - 台湾自动选择
+    - 日本
+    - 日本自动选择
+    - 新加坡
+    - 新加坡自动选择
+    - 美国
+    - 美国自动选择
+    - 英国
+    - 英国自动选择
+    - 其它地区
+    - 全部节点
+    - 自动选择
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Github.png
+- select:
+    name: Telegram
+    policies:
+    - 默认
+    - DIRECT
+    - 香港
+    - 香港自动选择
+    - 台湾
+    - 台湾自动选择
+    - 日本
+    - 日本自动选择
+    - 新加坡
+    - 新加坡自动选择
+    - 美国
+    - 美国自动选择
+    - 英国
+    - 英国自动选择
+    - 其它地区
+    - 全部节点
+    - 自动选择
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Telegram.png
+- select:
+    name: Twitter
+    policies:
+    - 默认
+    - DIRECT
+    - 香港
+    - 香港自动选择
+    - 台湾
+    - 台湾自动选择
+    - 日本
+    - 日本自动选择
+    - 新加坡
+    - 新加坡自动选择
+    - 美国
+    - 美国自动选择
+    - 英国
+    - 英国自动选择
+    - 其它地区
+    - 全部节点
+    - 自动选择
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Twitter.png
+- select:
+    name: ehentai
+    policies:
+    - 默认
+    - DIRECT
+    - 香港
+    - 香港自动选择
+    - 台湾
+    - 台湾自动选择
+    - 日本
+    - 日本自动选择
+    - 新加坡
+    - 新加坡自动选择
+    - 美国
+    - 美国自动选择
+    - 英国
+    - 英国自动选择
+    - 其它地区
+    - 全部节点
+    - 自动选择
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Panda.png
+- select:
+    name: 哔哩哔哩
+    policies:
+    - 默认
+    - DIRECT
+    - 香港
+    - 香港自动选择
+    - 台湾
+    - 台湾自动选择
+    - 日本
+    - 日本自动选择
+    - 新加坡
+    - 新加坡自动选择
+    - 美国
+    - 美国自动选择
+    - 英国
+    - 英国自动选择
+    - 其它地区
+    - 全部节点
+    - 自动选择
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/bilibili.png
+- select:
+    name: 哔哩东南亚
+    policies:
+    - 默认
+    - DIRECT
+    - 香港
+    - 香港自动选择
+    - 台湾
+    - 台湾自动选择
+    - 日本
+    - 日本自动选择
+    - 新加坡
+    - 新加坡自动选择
+    - 美国
+    - 美国自动选择
+    - 英国
+    - 英国自动选择
+    - 其它地区
+    - 全部节点
+    - 自动选择
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/bilibili.png
+- select:
+    name: 巴哈姆特
+    policies:
+    - 默认
+    - DIRECT
+    - 香港
+    - 香港自动选择
+    - 台湾
+    - 台湾自动选择
+    - 日本
+    - 日本自动选择
+    - 新加坡
+    - 新加坡自动选择
+    - 美国
+    - 美国自动选择
+    - 英国
+    - 英国自动选择
+    - 其它地区
+    - 全部节点
+    - 自动选择
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Bahamut.png
+- select:
+    name: YouTube
+    policies:
+    - 默认
+    - DIRECT
+    - 香港
+    - 香港自动选择
+    - 台湾
+    - 台湾自动选择
+    - 日本
+    - 日本自动选择
+    - 新加坡
+    - 新加坡自动选择
+    - 美国
+    - 美国自动选择
+    - 英国
+    - 英国自动选择
+    - 其它地区
+    - 全部节点
+    - 自动选择
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/YouTube.png
+- select:
+    name: NETFLIX
+    policies:
+    - 默认
+    - DIRECT
+    - 香港
+    - 香港自动选择
+    - 台湾
+    - 台湾自动选择
+    - 日本
+    - 日本自动选择
+    - 新加坡
+    - 新加坡自动选择
+    - 美国
+    - 美国自动选择
+    - 英国
+    - 英国自动选择
+    - 其它地区
+    - 全部节点
+    - 自动选择
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Netflix.png
+- select:
+    name: Spotify
+    policies:
+    - 默认
+    - DIRECT
+    - 香港
+    - 香港自动选择
+    - 台湾
+    - 台湾自动选择
+    - 日本
+    - 日本自动选择
+    - 新加坡
+    - 新加坡自动选择
+    - 美国
+    - 美国自动选择
+    - 英国
+    - 英国自动选择
+    - 其它地区
+    - 全部节点
+    - 自动选择
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Spotify.png
+- select:
+    name: 国内
+    policies:
+    - DIRECT
+    - 默认
+    - 香港
+    - 香港自动选择
+    - 台湾
+    - 台湾自动选择
+    - 日本
+    - 日本自动选择
+    - 新加坡
+    - 新加坡自动选择
+    - 美国
+    - 美国自动选择
+    - 英国
+    - 英国自动选择
+    - 其它地区
+    - 全部节点
+    - 自动选择
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/China_Map.png
+- select:
+    name: 其他
+    policies:
+    - 默认
+    - DIRECT
+    - 香港
+    - 香港自动选择
+    - 台湾
+    - 台湾自动选择
+    - 日本
+    - 日本自动选择
+    - 新加坡
+    - 新加坡自动选择
+    - 美国
+    - 美国自动选择
+    - 英国
+    - 英国自动选择
+    - 其它地区
+    - 全部节点
+    - 自动选择
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Final.png
+- select:
+    name: 香港
+    policies:
+    - ikuuu
+    - 网际快车
+    - 魔法
+    flatten: true
+    filter: (?i)(港|hk|hongkong|hong kong)
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/HK.png
+- select:
+    name: 台湾
+    policies:
+    - ikuuu
+    - 网际快车
+    - 魔法
+    flatten: true
+    filter: (?i)(台|tw|taiwan)
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/TW.png
+- select:
+    name: 日本
+    policies:
+    - ikuuu
+    - 网际快车
+    - 魔法
+    flatten: true
+    filter: (?i)(日|jp|japan)
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/JP.png
+- select:
+    name: 美国
+    policies:
+    - ikuuu
+    - 网际快车
+    - 魔法
+    flatten: true
+    filter: (?i)(美|us|unitedstates|united states)
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/US.png
+- select:
+    name: 英国
+    policies:
+    - ikuuu
+    - 网际快车
+    - 魔法
+    flatten: true
+    filter: (?i)(英|uk|unitedkingdom|united kingdom)
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/UK.png
+- select:
+    name: 新加坡
+    policies:
+    - ikuuu
+    - 网际快车
+    - 魔法
+    flatten: true
+    filter: (?i)(新|sg|singapore)
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/SG.png
+- select:
+    name: 其它地区
+    policies:
+    - ikuuu
+    - 网际快车
+    - 魔法
+    flatten: true
+    filter: (?i)^(?!.*(?:🇭🇰|🇹🇼|🇯🇵|🇸🇬|🇺🇸|🇬🇧|港|hk|hongkong|台|tw|taiwan|日|jp|japan|新|sg|singapore|美|us|unitedstates|英|uk|unitedkingdom)).*
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Available.png
+- select:
+    name: 全部节点
+    policies:
+    - ikuuu
+    - 网际快车
+    - 魔法
+    flatten: true
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Global.png
+- auto_test:
+    name: 自动选择
+    policies:
+    - ikuuu
+    - 网际快车
+    - 魔法
+    flatten: true
+    interval: 300
+    latency_test_url: https://www.gstatic.com/generate_204
+    tolerance: 10
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Auto.png
+- auto_test:
+    name: 香港自动选择
+    policies:
+    - 香港
+    flatten: true
+    filter: (?i)(港|hk|hongkong|hong kong)
+    interval: 300
+    tolerance: 10
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/HK.png
+- auto_test:
+    name: 台湾自动选择
+    policies:
+    - 台湾
+    flatten: true
+    filter: (?i)(台|tw|taiwan)
+    interval: 300
+    tolerance: 10
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/TW.png
+- auto_test:
+    name: 日本自动选择
+    policies:
+    - 日本
+    flatten: true
+    filter: (?i)(日|jp|japan)
+    interval: 300
+    tolerance: 10
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/JP.png
+- auto_test:
+    name: 美国自动选择
+    policies:
+    - 美国
+    flatten: true
+    filter: (?i)(美|us|unitedstates|united states)
+    interval: 300
+    tolerance: 10
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/US.png
+- auto_test:
+    name: 英国自动选择
+    policies:
+    - 英国
+    flatten: true
+    filter: (?i)(英|uk|unitedkingdom|united kingdom)
+    interval: 300
+    tolerance: 10
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/UK.png
+- auto_test:
+    name: 新加坡自动选择
+    policies:
+    - 新加坡
+    flatten: true
+    filter: (?i)(新|sg|singapore)
+    interval: 300
+    tolerance: 10
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/SG.png
+rules:
+- rule_set:
+    match: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ads-all.yaml
+    policy: REJECT
+    update_interval: 86400
+- rule_set:
+    match: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-clash.yaml
+    policy: REJECT
+    update_interval: 86400
+- rule_set:
+    match: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Clash.yaml
+    policy: REJECT
+    update_interval: 86400
+- ip_cidr:
+    match: 192.168.0.0/16
+    policy: DIRECT
+- ip_cidr:
+    match: 10.0.0.0/8
+    policy: DIRECT
+- ip_cidr:
+    match: 172.16.0.0/12
+    policy: DIRECT
+- rule_set:
+    match: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/private.yaml
+    policy: DIRECT
+    update_interval: 86400
+- rule_set:
+    match: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple@cn.yaml
+    policy: Apple
+    update_interval: 86400
+- rule_set:
+    match: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple-music@cn.yaml
+    policy: Apple
+    update_interval: 86400
+- rule_set:
+    match: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/bilibili.yaml
+    policy: 哔哩哔哩
+    update_interval: 86400
+- rule_set:
+    match: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.yaml
+    policy: 国内
+    update_interval: 86400
+- rule_set:
+    match: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/biliintl.yaml
+    policy: 哔哩东南亚
+    update_interval: 86400
+- rule_set:
+    match: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/ehentai.yaml
+    policy: ehentai
+    update_interval: 86400
+- rule_set:
+    match: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github.yaml
+    policy: Github
+    update_interval: 86400
+- rule_set:
+    match: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/twitter.yaml
+    policy: Twitter
+    update_interval: 86400
+- rule_set:
+    match: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/youtube.yaml
+    policy: YouTube
+    update_interval: 86400
+- rule_set:
+    match: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google.yaml
+    policy: Google
+    update_interval: 86400
+- rule_set:
+    match: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/telegram.yaml
+    policy: Telegram
+    update_interval: 86400
+- rule_set:
+    match: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/netflix.yaml
+    policy: NETFLIX
+    update_interval: 86400
+- rule_set:
+    match: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/bahamut.yaml
+    policy: 巴哈姆特
+    update_interval: 86400
+- rule_set:
+    match: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/spotify.yaml
+    policy: Spotify
+    update_interval: 86400
+- rule_set:
+    match: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/pixiv.yaml
+    policy: 其他
+    update_interval: 86400
+- rule_set:
+    match: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml
+    policy: 其他
+    update_interval: 86400
+- geoip:
+    match: CN
+    policy: 国内
+- rule_set:
+    match: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cn.yaml
+    policy: 国内
+    update_interval: 86400
+- rule_set:
+    match: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/google.yaml
+    policy: Google
+    update_interval: 86400
+- rule_set:
+    match: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/netflix.yaml
+    policy: NETFLIX
+    update_interval: 86400
+- rule_set:
+    match: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/telegram.yaml
+    policy: Telegram
+    update_interval: 86400
+- rule_set:
+    match: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/twitter.yaml
+    policy: Twitter
+    update_interval: 86400
+- default:
+    policy: 其他
