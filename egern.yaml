@@ -571,6 +571,10 @@ rules:
       policy: 哔哩哔哩
       update_interval: 86400
   - rule_set:
+      match: https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Egern/Google/Google.yaml
+      policy: Google
+      update_interval: 86400
+  - rule_set:
       match: https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Egern/China/China.yaml
       policy: 国内
       update_interval: 86400
@@ -593,10 +597,6 @@ rules:
   - rule_set:
       match: https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Egern/YouTube/YouTube.yaml
       policy: YouTube
-      update_interval: 86400
-  - rule_set:
-      match: https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Egern/Google/Google.yaml
-      policy: Google
       update_interval: 86400
   - rule_set:
       match: https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Egern/Telegram/Telegram.yaml
