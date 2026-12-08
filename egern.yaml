@@ -1,7 +1,17 @@
 ipv6: true
+# 允许外部连接通过 Wi-Fi 访问设备上的代理
 allow_external_connections: true
+# 使用真实 IP 的域名列表（不使用 Fake IP）。默认值是空数组
+real_ip_domains:
+  - "*.lan"
+  - "*.push.apple.com"
+# 劫持 DNS 的地址列表
 hijack_dns:
   - "*:53"
+# 自定义的代理延迟测试 URL。默认值是空
+proxy_latency_test_url: "https://www.gstatic.com/generate_204"
+# 自定义的直连延迟测试 URL。默认值是空
+direct_latency_test_url: "https://captive.apple.com/generate_204"
 dns:
   bootstrap:
     - 223.5.5.5
@@ -31,19 +41,19 @@ policy_groups:
       name: ikuuu
       type: select
       urls:
-      - https://ng10l.no-mad-sub.one/link/aaaaaaa?clash=3&extend=1
+      - https://ng10l.no-mad-sub.one/link/yDIvjdROmPYca1Av?clash=3&extend=1
       update_interval: 3600
   - external:
       name: 网际快车
       type: select
       urls:
-      - https://wj-kc.com/api/subscript/flclash/aaaaaaaaaa/aaaa-b8a3-4121-a3e7-aaaaa
+      - https://wj-kc.com/api/subscript/flclash/68d0a6224706764791b39ff9/2feda52a-b8a3-4121-a3e7-9d7e0dfd849b
       update_interval: 3600
   - external:
       name: 魔法
       type: select
       urls:
-      - https://get.apple-render.top/subscribe?token=aaaaaa
+      - https://get.apple-render.top/subscribe?token=10e7d8f9b7f5b6f7606fdd212b942fb2
       update_interval: 3600
   - select:
       name: 默认
