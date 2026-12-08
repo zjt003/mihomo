@@ -11,6 +11,7 @@ hijack_dns:
 # 指定自定义的 GeoIP 数据库 URL
 geoip_db_url: "https://github.com/Hackl0us/GeoIP2-CN/raw/release/Country.mmdb"
 # 指定自定义的 ASN 数据库 URL
+asn_db_url: "https://github.com/P3TERX/GeoLite.mmdb/raw/download/GeoLite2-ASN.mmdb"
 # 自定义的代理延迟测试 URL。默认值是空
 proxy_latency_test_url: "https://www.gstatic.com/generate_204"
 # 自定义的直连延迟测试 URL。默认值是空
