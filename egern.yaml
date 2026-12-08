@@ -8,6 +8,9 @@ real_ip_domains:
 # 劫持 DNS 的地址列表
 hijack_dns:
   - "*:53"
+# 指定自定义的 GeoIP 数据库 URL
+geoip_db_url: "https://github.com/Hackl0us/GeoIP2-CN/raw/release/Country.mmdb"
+# 指定自定义的 ASN 数据库 URL
 # 自定义的代理延迟测试 URL。默认值是空
 proxy_latency_test_url: "https://www.gstatic.com/generate_204"
 # 自定义的直连延迟测试 URL。默认值是空
