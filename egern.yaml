@@ -41,19 +41,19 @@ policy_groups:
       name: ikuuu
       type: select
       urls:
-      - https://ng10l.no-mad-sub.one/link/yDIvjdROmPYca1Av?clash=3&extend=1
+      - https://ng10l.no-mad-sub.one/link/aaaaaa?clash=3&extend=1
       update_interval: 3600
   - external:
       name: 网际快车
       type: select
       urls:
-      - https://wj-kc.com/api/subscript/flclash/68d0a6224706764791b39ff9/2feda52a-b8a3-4121-a3e7-9d7e0dfd849b
+      - https://wj-kc.com/api/subscript/flclash/aaaa/aa-b8a3-4121-a3e7-aa
       update_interval: 3600
   - external:
       name: 魔法
       type: select
       urls:
-      - https://get.apple-render.top/subscribe?token=10e7d8f9b7f5b6f7606fdd212b942fb2
+      - https://get.apple-render.top/subscribe?token=aaaaaa
       update_interval: 3600
   - select:
       name: 默认
