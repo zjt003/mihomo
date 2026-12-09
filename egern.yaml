@@ -646,3 +646,10 @@ rules:
       policy: 国内
   - default:
       policy: 默认
+url_rewrites:
+  - match: ^https?://(www\.)?g\.cn
+    location: https://www.google.com
+    status_code: 302
+  - match: ^https?://(www\.)?google\.cn
+    location: https://www.google.com
+    status_code: 302
