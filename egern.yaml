@@ -643,9 +643,11 @@ rules:
       update_interval: 86400
   - geoip:
       match: CN
-      policy: 国内
+      policy: DIRECT
+      no_resolve: true
   - default:
       policy: 默认
+# URL 重写列表
 url_rewrites:
   - match: ^https?://(www\.)?g\.cn
     location: https://www.google.com
