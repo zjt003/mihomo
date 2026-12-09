@@ -1,4 +1,8 @@
 ipv6: true
+# 全局阻断 QUIC(UDP 443)，强制回落 TCP 以便 MITM/分流；需要 QUIC 的策略组单独设 block_quic: false
+block_quic: true
+# 切换策略组时关闭已有连接，使新策略立即生效
+close_connections_on_policy_change: true
 # 允许外部连接通过 Wi-Fi 访问设备上的代理
 allow_external_connections: true
 # 绕过隧道代理的域名列表
@@ -31,6 +35,8 @@ real_ip_domains:
 # 劫持 DNS 的地址列表
 hijack_dns:
   - "*:53"
+# 仅虚拟网接口模式
+vif_only: true
 # 指定自定义的 GeoIP 数据库 URL
 geoip_db_url: "https://github.com/Hackl0us/GeoIP2-CN/raw/release/Country.mmdb"
 # 指定自定义的 ASN 数据库 URL
@@ -86,6 +92,9 @@ dns:
   proxy_nameservers:
     - https://dns.alidns.com/dns-query
     - https://doh.pub/dns-query
+  block_ips:
+    - 240.0.0.0/4
+    - 0.0.0.0/32
 policy_groups:
   - external:
       name: ikuuu
@@ -655,3 +664,9 @@ url_rewrites:
   - match: ^https?://(www\.)?google\.cn
     location: https://www.google.com
     status_code: 302
+# 模块配置列表
+modules:
+  - name: "广告过滤"
+    url: "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Surge/module/blockAds.module"
+    update_interval: 86400
+    enabled: true
