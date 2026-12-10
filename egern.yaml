@@ -588,6 +588,10 @@ rules:
       policy: DIRECT
       update_interval: 86400
   - rule_set:
+      match: https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Egern/ChinaASN/ChinaASN.yaml
+      policy: DIRECT
+      update_interval: 86400
+  - rule_set:
       match: https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Egern/Apple/Apple.yaml
       policy: Apple
       update_interval: 86400
