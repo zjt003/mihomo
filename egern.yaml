@@ -35,8 +35,15 @@ real_ip_domains:
 # 劫持 DNS 的地址列表
 hijack_dns:
   - "*:53"
-# 仅虚拟网接口模式
+# 仅虚拟网接口模式（tun模式）
 vif_only: true
+# 不经过虚拟网卡的路由
+vif_excluded_routes:
+  - 10.0.0.0/8
+  - 192.168.0.0/16
+  - 172.16.0.0/12
+  # 组播
+  - 224.0.0.0/4
 # 指定自定义的 GeoIP 数据库 URL
 geoip_db_url: "https://github.com/Hackl0us/GeoIP2-CN/raw/release/Country.mmdb"
 # 指定自定义的 ASN 数据库 URL
@@ -62,6 +69,9 @@ dns:
         value: domestic
     - domain_wildcard:
         match: "*.cn"
+        value: domestic
+    - proxy_rule_set:
+        match: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ChinaDomain.list
         value: domestic
     - domain_wildcard:
         match: "*"
@@ -95,6 +105,7 @@ dns:
   block_ips:
     - 240.0.0.0/4
     - 0.0.0.0/32
+  public_ip_lookup_url: https://ifconfig.me/ip
 policy_groups:
   - external:
       name: ikuuu
