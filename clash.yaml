@@ -164,7 +164,7 @@ rules:
   - RULE-SET,apple_domain,Apple
   - RULE-SET,applemusic_domain,Apple
   - RULE-SET,bilibili_domain,哔哩哔哩
-  - RULE_SET,asn,国内
+  - RULE-SET,asn,国内
   - RULE-SET,cn_domain,国内
   - RULE-SET,biliintl_domain,哔哩东南亚
   - RULE-SET,ehentai_domain,ehentai
