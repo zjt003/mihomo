@@ -356,7 +356,7 @@ policy_groups:
         - 自动选择
       icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/YouTube.png
   - select:
-      name: NETFLIX
+      name: Netflix
       policies:
         - 默认
         - DIRECT
@@ -637,7 +637,7 @@ rules:
       update_interval: 86400
   - rule_set:
       match: https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Egern/Netflix/Netflix.yaml
-      policy: NETFLIX
+      policy: Netflix
       update_interval: 86400
   - rule_set:
       match: https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Egern/Bahamut/Bahamut.yaml
@@ -671,3 +671,9 @@ modules:
     url: "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Surge/module/blockAds.module"
     update_interval: 86400
     enabled: true
+    enabled: true
+mitm:
+  hostnames:
+    includes:
+      - "*.g.cn"
+      - "*.google.cn"
