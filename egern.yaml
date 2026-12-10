@@ -510,70 +510,56 @@ policy_groups:
         - 魔法
       flatten: true
       icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Global.png
-  - auto_test:
+  - smart:
       name: 自动选择
       policies:
         - ikuuu
         - 网际快车
         - 魔法
       flatten: true
-      interval: 300
       latency_test_url: https://www.gstatic.com/generate_204
-      tolerance: 10
       icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Auto.png
-  - auto_test:
+  - smart:
       name: 香港自动选择
       policies:
         - 香港
       flatten: true
       filter: (?i)(港|hk|hongkong|hong kong)
-      interval: 300
-      tolerance: 10
       icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/HK.png
-  - auto_test:
+  - smart:
       name: 台湾自动选择
       policies:
         - 台湾
       flatten: true
       filter: (?i)(台|tw|taiwan)
-      interval: 300
-      tolerance: 10
       icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/TW.png
-  - auto_test:
+  - smart:
       name: 日本自动选择
       policies:
         - 日本
       flatten: true
       filter: (?i)(日|jp|japan)
-      interval: 300
-      tolerance: 10
       icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/JP.png
-  - auto_test:
+  - smart:
       name: 美国自动选择
       policies:
         - 美国
       flatten: true
       filter: (?i)(美|us|unitedstates|united states)
-      interval: 300
-      tolerance: 10
       icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/US.png
-  - auto_test:
+  - smart:
       name: 英国自动选择
       policies:
         - 英国
       flatten: true
       filter: (?i)(英|uk|unitedkingdom|united kingdom)
-      interval: 300
-      tolerance: 10
       icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/UK.png
-  - auto_test:
+  - smart:
       name: 新加坡自动选择
       policies:
         - 新加坡
       flatten: true
       filter: (?i)(新|sg|singapore)
-      interval: 300
-      tolerance: 10
       icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/SG.png
 rules:
   - rule_set:
