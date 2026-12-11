@@ -11,7 +11,7 @@ proxy-providers:
     # 覆盖节点内容(additional-suffix在节点名称后增加固定后缀 additional-prefix在节点名称前增加固定前缀)
     override: {additional-suffix: '[run]'}
 log-level: silent
-ipv6: true
+ipv6: false
 allow-lan: true
 mixed-port: 7890
 external-controller: 127.0.0.1:9090
