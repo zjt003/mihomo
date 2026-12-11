@@ -44,9 +44,6 @@ vif_excluded_routes:
   - 172.16.0.0/12
   # 组播
   - 224.0.0.0/4
-# 回环地址
-vif_hairpin_addresses:
-  - 10.7.0.1
 # 指定自定义的 GeoIP 数据库 URL
 geoip_db_url: "https://github.com/Hackl0us/GeoIP2-CN/raw/release/Country.mmdb"
 # 指定自定义的 ASN 数据库 URL
@@ -589,10 +586,6 @@ rules:
   - ip_cidr:
       match: 172.16.0.0/12
       policy: DIRECT
-  - ip_cidr:
-      match: 10.7.0.1/32
-      policy: DIRECT
-      no-resolve: true
   - rule_set:
       match: https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Egern/Lan/Lan.yaml
       policy: DIRECT
