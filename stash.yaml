@@ -177,7 +177,6 @@ rules:
   - RULE-SET,private,直连
   - GEOIP,LAN,直连,no-resolve
   - GEOIP,CN,直连
-  - IP-CIDR,10.7.0.1/32,DIRECT,no-resolve
   # 域名
   - RULE-SET,apple_domain,Apple
   - RULE-SET,applemusic_domain,Apple
