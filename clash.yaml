@@ -174,7 +174,7 @@ rules:
   # 私有+LAN
   - RULE-SET,private,直连
   - GEOIP,LAN,直连,no-resolve
-  - GEOIP,LAN,直连
+  - GEOIP,CN,直连
   # 域名
   - RULE-SET,apple_domain,Apple
   - RULE-SET,applemusic_domain,Apple
