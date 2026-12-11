@@ -112,18 +112,21 @@ policy_groups:
       type: select
       urls:
         - https://ng10l.no-mad-sub.one/link/aaaaaa?clash=3&extend=1
+      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Area.png
       update_interval: 3600
   - external:
       name: 网际快车
       type: select
       urls:
         - https://wj-kc.com/api/subscript/flclash/aaaa/aa-b8a3-4121-a3e7-aa
+      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Area.png
       update_interval: 3600
   - external:
       name: 魔法
       type: select
       urls:
         - https://get.apple-render.top/subscribe?token=aaaaaa
+      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Area.png
       update_interval: 3600
   - select:
       name: 默认
@@ -144,7 +147,7 @@ policy_groups:
         - 英国自动选择
         - 其它地区
         - 全部节点
-      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Proxy.png
+      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Proxy.png
   - select:
       name: Google
       policies:
@@ -165,7 +168,7 @@ policy_groups:
         - 其它地区
         - 全部节点
         - 自动选择
-      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Google_Search.png
+      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Google_Search.png
   - select:
       name: Apple
       policies:
@@ -186,7 +189,7 @@ policy_groups:
         - 其它地区
         - 全部节点
         - 自动选择
-      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Apple.png
+      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Apple.png
   - select:
       name: Github
       policies:
@@ -207,7 +210,7 @@ policy_groups:
         - 其它地区
         - 全部节点
         - 自动选择
-      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Github.png
+      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/GitHub.png
   - select:
       name: Telegram
       policies:
@@ -228,7 +231,7 @@ policy_groups:
         - 其它地区
         - 全部节点
         - 自动选择
-      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Telegram.png
+      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Telegram.png
   - select:
       name: Twitter
       policies:
@@ -249,7 +252,7 @@ policy_groups:
         - 其它地区
         - 全部节点
         - 自动选择
-      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Twitter.png
+      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Twitter.png
   - select:
       name: ehentai
       policies:
@@ -270,7 +273,7 @@ policy_groups:
         - 其它地区
         - 全部节点
         - 自动选择
-      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Panda.png
+      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Panda.png
   - select:
       name: 哔哩哔哩
       policies:
@@ -291,7 +294,7 @@ policy_groups:
         - 其它地区
         - 全部节点
         - 自动选择
-      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/bilibili.png
+      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/bilibili.png
   - select:
       name: 哔哩东南亚
       policies:
@@ -312,7 +315,7 @@ policy_groups:
         - 其它地区
         - 全部节点
         - 自动选择
-      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/bilibili.png
+      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/bilibili.png
   - select:
       name: 巴哈姆特
       policies:
@@ -333,7 +336,7 @@ policy_groups:
         - 其它地区
         - 全部节点
         - 自动选择
-      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Bahamut.png
+      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Bahamut.png
   - select:
       name: YouTube
       policies:
@@ -354,7 +357,7 @@ policy_groups:
         - 其它地区
         - 全部节点
         - 自动选择
-      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/YouTube.png
+      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/YouTube.png
   - select:
       name: Netflix
       policies:
@@ -375,7 +378,7 @@ policy_groups:
         - 其它地区
         - 全部节点
         - 自动选择
-      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Netflix.png
+      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Netflix.png
   - select:
       name: Spotify
       policies:
@@ -396,7 +399,7 @@ policy_groups:
         - 其它地区
         - 全部节点
         - 自动选择
-      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Spotify.png
+      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Spotify.png
   - select:
       name: 国内
       policies:
@@ -417,7 +420,7 @@ policy_groups:
         - 其它地区
         - 全部节点
         - 自动选择
-      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/China_Map.png
+      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/China_Map.png
   - select:
       name: 其他
       policies:
@@ -438,7 +441,7 @@ policy_groups:
         - 其它地区
         - 全部节点
         - 自动选择
-      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Final.png
+      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Final.png
   - select:
       name: 香港
       policies:
@@ -447,7 +450,7 @@ policy_groups:
         - 魔法
       flatten: true
       filter: (?i)(港|hk|hongkong|hong kong)
-      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/HK.png
+      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hong_Kong.png
   - select:
       name: 台湾
       policies:
@@ -456,7 +459,7 @@ policy_groups:
         - 魔法
       flatten: true
       filter: (?i)(台|tw|taiwan)
-      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/TW.png
+      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Taiwan.png
   - select:
       name: 日本
       policies:
@@ -465,7 +468,7 @@ policy_groups:
         - 魔法
       flatten: true
       filter: (?i)(日|jp|japan)
-      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/JP.png
+      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Japan.png
   - select:
       name: 美国
       policies:
@@ -474,7 +477,7 @@ policy_groups:
         - 魔法
       flatten: true
       filter: (?i)(美|us|unitedstates|united states)
-      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/US.png
+      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/United_States.png
   - select:
       name: 英国
       policies:
@@ -483,7 +486,7 @@ policy_groups:
         - 魔法
       flatten: true
       filter: (?i)(英|uk|unitedkingdom|united kingdom)
-      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/UK.png
+      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/United_Kingdom.png
   - select:
       name: 新加坡
       policies:
@@ -492,7 +495,7 @@ policy_groups:
         - 魔法
       flatten: true
       filter: (?i)(新|sg|singapore)
-      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/SG.png
+      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Singapore.png
   - select:
       name: 其它地区
       policies:
@@ -501,7 +504,7 @@ policy_groups:
         - 魔法
       flatten: true
       filter: (?i)^(?!.*(?:🇭🇰|🇹🇼|🇯🇵|🇸🇬|🇺🇸|🇬🇧|港|hk|hongkong|台|tw|taiwan|日|jp|japan|新|sg|singapore|美|us|unitedstates|英|uk|unitedkingdom)).*
-      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Available.png
+      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Available.png
   - select:
       name: 全部节点
       policies:
@@ -509,7 +512,7 @@ policy_groups:
         - 网际快车
         - 魔法
       flatten: true
-      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Global.png
+      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Global.png
   - smart:
       name: 自动选择
       policies:
@@ -518,49 +521,49 @@ policy_groups:
         - 魔法
       flatten: true
       latency_test_url: https://www.gstatic.com/generate_204
-      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Auto.png
+      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
   - smart:
       name: 香港自动选择
       policies:
         - 香港
       flatten: true
       filter: (?i)(港|hk|hongkong|hong kong)
-      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/HK.png
+      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hong_Kong.png
   - smart:
       name: 台湾自动选择
       policies:
         - 台湾
       flatten: true
       filter: (?i)(台|tw|taiwan)
-      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/TW.png
+      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Taiwan.png
   - smart:
       name: 日本自动选择
       policies:
         - 日本
       flatten: true
       filter: (?i)(日|jp|japan)
-      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/JP.png
+      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Japan.png
   - smart:
       name: 美国自动选择
       policies:
         - 美国
       flatten: true
       filter: (?i)(美|us|unitedstates|united states)
-      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/US.png
+      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/United_States.png
   - smart:
       name: 英国自动选择
       policies:
         - 英国
       flatten: true
       filter: (?i)(英|uk|unitedkingdom|united kingdom)
-      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/UK.png
+      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/United_Kingdom.png
   - smart:
       name: 新加坡自动选择
       policies:
         - 新加坡
       flatten: true
       filter: (?i)(新|sg|singapore)
-      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/SG.png
+      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Singapore.png
 rules:
   - rule_set:
       match: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ads-all.list
