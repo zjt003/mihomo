@@ -1,6 +1,6 @@
 # 策略组相关
 pr: &pr {type: select, proxies: [默认, 直连, 香港, 香港自动选择, 台湾, 台湾自动选择, 日本, 日本自动选择, 新加坡, 新加坡自动选择, 美国, 美国自动选择, 英国, 英国自动选择, 其它地区, 全部节点, 自动选择]}
-#这里是订阅更新和延迟测试相关的
+# 这里是订阅更新和延迟测试相关的
 p: &p {type: http, interval: 3600, health-check: {enable: true, url: "https://www.gstatic.com/generate_204", interval: 300}}
 
 # url 里填写自己的订阅,名称不能重复
@@ -135,7 +135,7 @@ proxies:
     auth-key: tskey-auth-xxxx
 proxy-groups:
   - {name: 默认, type: select, proxies: [自动选择, 直连, 香港, 香港自动选择, 台湾, 台湾自动选择, 日本, 日本自动选择, 新加坡, 新加坡自动选择, 美国, 美国自动选择, 英国, 英国自动选择, 其它地区, 全部节点], icon: "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Proxy.png"}
-  #- {name: Smart Group, type: smart, proxies: [自动选择, 直连, 香港, 香港自动选择, 台湾, 台湾自动选择, 日本, 日本自动选择, 新加坡, 新加坡自动选择, 美国, 美国自动选择,英国, 英国自动选择, 其它地区, 全部节点], policy-priority: "Premium:0.9;SG:1.3", uselightgbm: true, collectdata: true, strategy: sticky-sessions, sample-rate: 1, icon: "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png"}
+  # - {name: Smart Group, type: smart, proxies: [自动选择, 直连, 香港, 香港自动选择, 台湾, 台湾自动选择, 日本, 日本自动选择, 新加坡, 新加坡自动选择, 美国, 美国自动选择,英国, 英国自动选择, 其它地区, 全部节点], policy-priority: "Premium:0.9;SG:1.3", uselightgbm: true, collectdata: true, strategy: sticky-sessions, sample-rate: 1, icon: "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png"}
   - {name: Google, <<: *pr, icon: "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Google_Search.png"}
   - {name: Apple, <<: *pr, icon: "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Apple.png"}
   - {name: Github, <<: *pr, icon: "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Github.png"}
@@ -150,7 +150,7 @@ proxy-groups:
   - {name: Spotify, <<: *pr, icon: "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Spotify.png"}
   - {name: 国内, type: select, proxies: [直连, 默认, 香港, 香港自动选择, 台湾, 台湾自动选择, 日本, 日本自动选择, 新加坡, 新加坡自动选择, 美国, 美国自动选择, 英国, 英国自动选择, 其它地区, 全部节点, 自动选择], icon: "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/China_Map.png"}
   - {name: 其他, <<: *pr, icon: "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Final.png"}
-  #地区分组
+  # 地区分组
   - {name: 香港, type: select, include-all: true, filter: "(?i)(?!直连)(港|hk|hongkong|hong kong)", icon: "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hong_Kong.png"}
   - {name: 台湾, type: select, include-all: true, filter: "(?i)(?!直连)(台|tw|taiwan)", icon: "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Taiwan.png"}
   - {name: 日本, type: select, include-all: true, filter: "(?i)(?!直连)(日|jp|japan)", icon: "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Japan.png"}
@@ -171,10 +171,11 @@ rules:
   - GEOSITE,category-ads-all,REJECT
   - RULE-SET,anti-AD,REJECT
   - RULE-SET,AWAvenue-Ads,REJECT
-  #私有+lan
+  # 私有+LAN
   - RULE-SET,private,直连
-  - GEOIP,lan,直连,no-resolve
-  #域名
+  - GEOIP,LAN,直连,no-resolve
+  - GEOIP,LAN,直连
+  # 域名
   - RULE-SET,apple_domain,Apple
   - RULE-SET,applemusic_domain,Apple
   - RULE-SET,bilibili_domain,哔哩哔哩
@@ -192,7 +193,7 @@ rules:
   - RULE-SET,spotify_domain,Spotify
   - RULE-SET,pixiv_domain,其他
   - RULE-SET,geolocation-!cn,其他
-  #IP
+  # IP
   - RULE-SET,cn_ip,国内
   - RULE-SET,google_ip,Google
   - RULE-SET,netflix_ip,Netflix
