@@ -172,8 +172,6 @@ rules:
   - RULE-SET,anti-AD,REJECT
   - RULE-SET,AWAvenue-Ads,REJECT
   # 私有+LAN
-  - GEOSITE,private,直连
-  - GEOIP,private,直连
   - RULE-SET,private,直连
   - GEOIP,LAN,直连,no-resolve
   - GEOIP,CN,直连
