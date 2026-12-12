@@ -674,7 +674,6 @@ modules:
     url: "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Surge/module/blockAds.module"
     update_interval: 86400
     enabled: true
-    enabled: true
 mitm:
   hostnames:
     includes:
