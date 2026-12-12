@@ -181,7 +181,7 @@ rules:
   - RULE-SET,apple_domain,Apple
   - RULE-SET,applemusic_domain,Apple
   - RULE-SET,bilibili_domain,哔哩哔哩
-  - RULE-SET,asn,国内
+  - RULE-SET,asn,国内,no-resolve
   - RULE-SET,cn_domain,国内
   - RULE-SET,biliintl_domain,哔哩东南亚
   - RULE-SET,ehentai_domain,ehentai
@@ -201,7 +201,7 @@ rules:
   - RULE-SET,netflix_ip,Netflix
   - RULE-SET,telegram_ip,Telegram
   - RULE-SET,twitter_ip,Twitter
-  - MATCH,其他
+  - MATCH,默认
 
 rule-anchor:
   ip: &ip {type: http, interval: 86400, behavior: ipcidr, format: mrs}
